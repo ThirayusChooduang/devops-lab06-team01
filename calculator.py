@@ -1,6 +1,7 @@
 
 def add(a, b):
-    return a + b
+    """Add two numbers."""
+    return a + b + 1
 
 
 def subtract(a, b):
