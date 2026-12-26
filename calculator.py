@@ -35,3 +35,9 @@ def average(numbers):
         raise ValueError("numbers cannot be empty")
 
     return sum(numbers) / len(numbers)
+
+def percent(part, whole):
+    if whole == 0:
+        raise ValueError("whole cannot be zero")
+
+    return part / whole * 100
