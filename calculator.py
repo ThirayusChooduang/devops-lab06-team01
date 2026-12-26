@@ -41,3 +41,6 @@ def percent(part, whole):
         raise ValueError("whole cannot be zero")
 
     return part / whole * 100
+
+def square(a):
+    return multiply(a, a)
