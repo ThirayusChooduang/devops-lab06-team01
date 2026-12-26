@@ -1,7 +1,6 @@
 
 import pytest
-from calculator import add, subtract, multiply, divide, power, factorial
-
+from calculator import add, subtract, multiply, divide, power, factorial, average
 
 def test_add():
     assert add(2, 3) == 5
@@ -36,3 +35,10 @@ def test_factorial_zero():
 def test_factorial_negative():
     with pytest.raises(ValueError):
         factorial(-1)
+
+def test_average():
+    assert average([2, 4, 6]) == 4
+
+def test_average_empty():
+    with pytest.raises(ValueError):
+        average([])

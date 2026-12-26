@@ -29,3 +29,9 @@ def factorial(n):
         result *= i
 
     return result
+
+def average(numbers):
+    if len(numbers) == 0:
+        raise ValueError("numbers cannot be empty")
+
+    return sum(numbers) / len(numbers)
