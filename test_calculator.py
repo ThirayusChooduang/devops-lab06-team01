@@ -1,6 +1,6 @@
 
 import pytest
-from calculator import add, subtract, times, divide, power, factorial, average, percent
+from calculator import add, subtract, times, divide, power, factorial, average, percent, maximum
 
 def test_add():
     assert add(2, 3) == 5
@@ -50,3 +50,13 @@ def test_percent():
 def test_percent_zero():
     with pytest.raises(ValueError):
         percent(10, 0)
+
+def test_maximum():
+    assert maximum([2, 8, 4, 6]) == 8
+
+def test_maximum_negative():
+    assert maximum([-5, -2, -10]) == -2
+
+def test_maximum_empty():
+    with pytest.raises(ValueError):
+        maximum([])
