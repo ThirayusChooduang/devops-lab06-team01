@@ -7,16 +7,11 @@
 
 
 | สมาชิก | บทบาท | ฟังก์ชันที่รับผิดชอบ | งานเพิ่มเติม |
-
 |---|---|---|---|
-
 | Member 1 | Maintainer | factorial(n) | สร้าง Repository ตั้ง Ruleset และ Merge PR |
-
-| Member 2 | Scribe | average(numbers) | รวบรวมคำตอบลงไฟล์นี้ |
-
-| Member 3 | CI Keeper | percent(part, whole) | สร้าง CI Workflow และตรวจสอบ CI |
-
-| Member 4 | Log Reader | maximum(numbers) | สรุปผล Workflow Runs |
+| Member 2 | Scribe | average(numbers) | รวบรวมคำตอบและทำ Breaker (4.1) |
+| Member 3 | CI Keeper | percent(part, whole) | สร้าง CI Workflow และทำ X (4.2) |
+| Member 4 | Log Reader | maximum(numbers) | สรุป Workflow Runs และทำ Y (4.2) |
 
 
 
@@ -27,12 +22,9 @@
 \### 1.1 Exit Code และผลการทดสอบ
 
 
-
-\- Exit Code 0 หมายถึงโปรแกรมทำงานสำเร็จและการทดสอบผ่าน
-
-\- Exit Code ที่ไม่ใช่ 0 หมายถึงเกิดข้อผิดพลาดหรือการทดสอบไม่ผ่าน
-
-\- GitHub Actions ใช้ผลการทดสอบเพื่อตัดสินว่า CI ผ่านหรือไม่ผ่าน
+- Exit Code 0 หมายถึงโปรแกรมทำงานสำเร็จและการทดสอบผ่าน
+- Exit Code ที่ไม่ใช่ 0 หมายถึงเกิดข้อผิดพลาดหรือการทดสอบไม่ผ่าน
+- GitHub Actions ใช้ผลการทดสอบเพื่อตัดสินว่า CI ผ่านหรือไม่ผ่าน
 
 
 
@@ -70,7 +62,7 @@
 
 
 
-จากการตรวจสอบหน้า Actions พบว่ามี Workflow Runs ทั้งหมด 20 ครั้ง แบ่งเป็นการทำงานสำเร็จ 18 ครั้ง และไม่สำเร็จ 2 ครั้ง
+จากการตรวจสอบหน้า GitHub Actions พบว่ามี Workflow Runs ทั้งหมด 28 ครั้ง แบ่งเป็นการทำงานสำเร็จ 26 ครั้ง และไม่สำเร็จ 2 ครั้ง
 
 
 
@@ -119,8 +111,19 @@
 \## 5. สรุปผลการทำงานของกลุ่ม
 
 
-
 สมาชิกทุกคนร่วมกันพัฒนาโปรแกรม แบ่งหน้าที่สร้างฟังก์ชัน ทดสอบโค้ด ตรวจสอบ Pull Request และแก้ไขข้อผิดพลาด โดยใช้ GitHub Actions ช่วยตรวจสอบโค้ดอัตโนมัติก่อน Merge เข้า main
+
+## 6. ประวัติการทำงาน Git
+
+### 6.1 Git Log
+
+ใช้คำสั่ง `git log --oneline --graph --all` เพื่อแสดงประวัติ Commit และการ Merge ของสมาชิกใน Repository
+
+### 6.2 Git Shortlog
+
+ใช้คำสั่ง `git shortlog -sn HEAD` เพื่อสรุปจำนวน Commit ของผู้พัฒนาแต่ละคน
+
+ผลการตรวจสอบพบว่า ThirayusChooduang มีจำนวน 29 Commits
 
 
 
