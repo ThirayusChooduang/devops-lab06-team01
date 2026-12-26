@@ -1,6 +1,6 @@
 
 import pytest
-from calculator import add, subtract, multiply, divide, power
+from calculator import add, subtract, multiply, divide, power, factorial
 
 
 def test_add():
@@ -26,3 +26,13 @@ def test_divide_by_zero():
 
 def test_power():
     assert power(2, 3) == 8
+
+def test_factorial():
+    assert factorial(5) == 120
+
+def test_factorial_zero():
+    assert factorial(0) == 1
+
+def test_factorial_negative():
+    with pytest.raises(ValueError):
+        factorial(-1)
