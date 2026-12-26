@@ -10,6 +10,9 @@ def subtract(a, b):
 def times(a, b):
     return a * b
 
+def square(a):
+    return times(a, a)
+
 
 def divide(a, b):
     if b == 0:
