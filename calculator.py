@@ -44,3 +44,9 @@ def percent(part, whole):
         raise ValueError("whole cannot be zero")
 
     return part / whole * 100
+
+def maximum(numbers):
+    if len(numbers) == 0:
+        raise ValueError("numbers cannot be empty")
+
+    return max(numbers)
