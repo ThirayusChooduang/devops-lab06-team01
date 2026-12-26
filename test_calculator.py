@@ -1,6 +1,6 @@
 
 import pytest
-from calculator import add, subtract, multiply, divide, power, factorial, average, percent
+from calculator import add, subtract, times, divide, power, factorial, average, percent
 
 def test_add():
     assert add(2, 3) == 5
@@ -10,8 +10,8 @@ def test_subtract():
     assert subtract(5, 2) == 3
 
 
-def test_multiply():
-    assert multiply(3, 4) == 12
+def test_times():
+    assert times(3, 4) == 12
 
 
 def test_divide():
